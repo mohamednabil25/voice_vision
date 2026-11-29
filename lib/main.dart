@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:voice_vision/colors.dart';
-import 'package:voice_vision/homescreen.dart';
+import 'package:voice_vision/Homescrren/homescreen.dart';
+import 'package:voice_vision/welcomepage/first_page.dart';
 
 void main() {
   runApp(
@@ -8,7 +9,7 @@ void main() {
       debugShowCheckedModeBanner: false,
       title: 'Voice Vision',
       theme: ThemeData(scaffoldBackgroundColor: Colorss.gray),
-      home: HomeScreen(),
+      home: WelcomeScreen(),
     ),
   );
 }

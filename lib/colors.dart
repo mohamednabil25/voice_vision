@@ -8,4 +8,6 @@ class Colorss {
   static const Color red = Color(0xffFFDAD6);
   static const Color blue1 = Color(0xff40608B);
   static const Color blue2 = Color(0xff041B3C);
+  static const Color blue3 = Color(0xffDCE7FF);
+  static const Color white = Color.fromARGB(255, 255, 255, 255);
 }

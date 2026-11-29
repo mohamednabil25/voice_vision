@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:voice_vision/colors.dart';
-import 'package:voice_vision/speaker.dart';
+import 'package:voice_vision/Homescrren/speaker.dart';
 
 class Welcom extends StatelessWidget {
   const Welcom({super.key});

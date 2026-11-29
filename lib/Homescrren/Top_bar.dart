@@ -19,10 +19,13 @@ class Top_bar extends StatelessWidget {
             color: Colorss.blue,
             shape: BoxShape.circle,
           ),
-          child: const Icon(
-            Icons.remove_red_eye_outlined,
-            color: Colorss.primaryColor,
-            size: 30,
+          child: IconButton(
+            icon: const Icon(
+              Icons.remove_red_eye_outlined,
+              color: Colorss.primaryColor,
+              size: 30,
+            ),
+            onPressed: () {},
           ),
         ),
         SizedBox(width: width * 0.04),
@@ -49,12 +52,10 @@ class Top_bar extends StatelessWidget {
         ),
         const Spacer(),
         IconButton(
-          onPressed: () {},
-          icon: const Icon(
-            Icons.settings_outlined,
-            color: Colorss.blue2,
-            size: 30,
-          ),
+          onPressed: () {
+            Scaffold.of(context).openEndDrawer();
+          },
+          icon: const Icon(Icons.menu, color: Colorss.blue1, size: 30),
         ),
       ],
     );

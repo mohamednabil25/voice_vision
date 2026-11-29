@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart' hide Card;
 import 'package:voice_vision/colors.dart';
 import 'package:voice_vision/icon.dart';
-import 'package:voice_vision/Card.dart';
-import 'package:voice_vision/speaker.dart';
+import 'package:voice_vision/object_detect/Card.dart';
+import 'package:voice_vision/Homescrren/speaker.dart';
 
 class EmergencyCard extends StatelessWidget {
   final VoidCallback onTap;
