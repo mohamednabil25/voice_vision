@@ -1,0 +1,191 @@
+{
+  "@@locale": "en",
+  "message001": "No banknotes detected yet",
+  "message002": "{amount} EGP x {count}",
+  "@message002": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "message003": "{amount} EGP",
+  "@message003": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "message004": "No arrangement detected",
+  "message005": "One banknote detected",
+  "message006": "Right to left",
+  "message007": "Top to bottom",
+  "message008": "center",
+  "message009": "right",
+  "message010": "left",
+  "message011": "rightmost",
+  "message012": "leftmost",
+  "message013": "second from right",
+  "message014": "second from left",
+  "message015": "{index}th from right",
+  "@message015": {
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    }
+  },
+  "message016": "top",
+  "message017": "bottom",
+  "message018": "middle",
+  "message019": "topmost",
+  "message020": "bottommost",
+  "message021": "second from top",
+  "message022": "second from bottom",
+  "message023": "{index}th from top",
+  "@message023": {
+    "placeholders": {
+      "index": {
+        "type": "String"
+      }
+    }
+  },
+  "message024": "No banknotes detected",
+  "message025": "{amount} EGP ({position})",
+  "@message025": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "message026": "{amount} Egyptian pounds at {position}",
+  "@message026": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "position": {
+        "type": "String"
+      }
+    }
+  },
+  "message027": "The total is {total} Egyptian pounds. ",
+  "@message027": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "message028": "The banknotes are arranged {arrangement}. ",
+  "@message028": {
+    "placeholders": {
+      "arrangement": {
+        "type": "String"
+      }
+    }
+  },
+  "message029": "Currency Page",
+  "message030": "Currency Reader Active",
+  "message031": "LIVE",
+  "message032": "Currency Vision - Recognition",
+  "message033": "Waiting for banknotes...",
+  "message034": "{count} banknotes detected",
+  "@message034": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "message035": "Waiting for Detection",
+  "message036": "{confidence}% Average Confidence",
+  "@message036": {
+    "placeholders": {
+      "confidence": {
+        "type": "String"
+      }
+    }
+  },
+  "message037": "TOTAL DETECTED VALUE",
+  "message038": "-- EGP",
+  "message039": "{total} EGP",
+  "@message039": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "message040": "Egyptian Pounds",
+  "message041": "DETECTED CURRENCIES",
+  "message042": "BANKNOTE ARRANGEMENT",
+  "message043": "Read Currency Aloud",
+  "message044": "Scan Another Banknote",
+  "message045": "Clear Detection Results",
+  "message046": "CURRENCY READER",
+  "message047": "Place banknotes clearly in front of the camera",
+  "message048": "Emergency Services",
+  "message049": "Face Recognition",
+  "message050": "Face Recognition",
+  "message051": "Settings",
+  "message052": "Profile",
+  "message053": "Switch to Arabic",
+  "message054": "Explore Features",
+  "message055": "Tap or speak mode",
+  "message056": "Currency",
+  "message057": "Identify banknotes instantly",
+  "message058": "Objects",
+  "message059": "Spatial real-world scan",
+  "message060": "Reading text",
+  "message061": "Reading text from images",
+  "message062": "Identify faces in images",
+  "message063": "Emergency & Safety",
+  "message064": "Contact caregiver\ncheck safe zone",
+  "message065": "Home",
+  "message066": "Hello, Mohamed!",
+  "message067": "How can I help you today?",
+  "message068": "Listening ready • Say \"Hey Vision\"",
+  "message069": "No camera found",
+  "message070": "Object Detect",
+  "message071": "NEAREST OBJECTS",
+  "message072": "Coffee mug on table",
+  "message073": "Ceramic coffee mug standing upright on a wooden table, about 80 cm in front of you.",
+  "message074": "Other Items in Room",
+  "message075": "2 Detected",
+  "message076": "Ergonomic Swivel Chair",
+  "message077": "Left side",
+  "message078": "Open Hallway Doorway",
+  "message079": "Path clear",
+  "message080": "Read Full Scene",
+  "message081": "VOICE VISION HELPER",
+  "message082": "Ask anytime: \"What is in front of me?\"",
+  "message083": "Personal Details",
+  "message084": "FULL NAME",
+  "message085": "EMAIL ADDRESS",
+  "message086": "PHONE",
+  "message087": "Primary Caregiver Linked",
+  "message088": "Caregiver",
+  "message089": "Active & Connected - Receives SOS alerts",
+  "message090": "Call Sarah Now",
+  "message091": "Caregiver Permissions",
+  "message092": "Save Profile Changes",
+  "message093": "Log Out of Voice Vision",
+  "message094": "Tap card to voice edit",
+  "message095": "Reading Text",
+  "message096": "Reading text",
+  "message097": "العربية",
+  "message098": "Welcome to Voice Vision",
+  "message099": "Choose how you want to use the app",
+  "message100": "Blind",
+  "message101": "Tools to help you navigate and request assistance",
+  "message102": "Follow the condition of someone you care about and stay in touch"
+}
