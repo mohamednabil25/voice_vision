@@ -98,7 +98,9 @@ class HomeScreen extends StatelessWidget {
                 onTap: () {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (context) => Emergency_page()),
+                    MaterialPageRoute(
+                      builder: (context) => const EmergencyPage(),
+                    ),
                   );
                 },
               ),
@@ -155,7 +157,7 @@ class HomeScreen extends StatelessWidget {
                           Navigator.push(
                             context,
                             MaterialPageRoute(
-                              builder: (context) => Read_page(),
+                              builder: (context) => ReadScreen(),
                             ),
                           );
                         },
