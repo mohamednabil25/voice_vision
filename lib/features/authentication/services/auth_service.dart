@@ -22,7 +22,7 @@ class AuthService {
     };
 
     // User: send language only.
-    if (role == 'user') {
+    if (role == 'User') {
       if (language == null || language.isEmpty) {
         throw ArgumentError('Language is required for user registration.');
       }
@@ -30,7 +30,7 @@ class AuthService {
       requestBody['language'] = language;
     }
     // Caregiver: send phone number only.
-    else if (role == 'caregiver') {
+    else if (role == 'Caregiver') {
       if (phoneNumber == null || phoneNumber.trim().isEmpty) {
         throw ArgumentError(
           'Phone number is required for caregiver registration.',

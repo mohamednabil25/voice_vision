@@ -110,7 +110,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         runSpacing: 8,
                         children: [
                           _buildRadioOption(
-                            value: 'user',
+                            value: 'User',
                             label: l10n.authUserRole,
                             groupValue: _selectedRole,
                             onChanged: (role) {
@@ -122,7 +122,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                             },
                           ),
                           _buildRadioOption(
-                            value: 'caregiver',
+                            value: 'Caregiver',
                             label: l10n.authCaregiverRole,
                             groupValue: _selectedRole,
                             onChanged: (role) {
@@ -197,7 +197,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         const SizedBox(height: 17),
 
                         // CAREGIVER PHONE NUMBER ONLY
-                        if (_selectedRole == 'caregiver') ...[
+                        if (_selectedRole == 'Caregiver') ...[
                           _buildLabel(isArabic ? 'رقم الهاتف' : 'Phone Number'),
                           const SizedBox(height: 7),
 
@@ -316,7 +316,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
                         const SizedBox(height: 17),
 
                         // USER LANGUAGE ONLY
-                        if (_selectedRole == 'user') ...[
+                        if (_selectedRole == 'User') ...[
                           _buildLabel(l10n.authPreferredLanguage),
                           const SizedBox(height: 15),
 
@@ -541,8 +541,8 @@ class _RegisterScreenState extends State<RegisterScreen> {
         name: _nameController.text.trim(),
         email: _emailController.text.trim(),
         password: password,
-        language: _selectedRole == 'user' ? _selectedLanguage : null,
-        phoneNumber: _selectedRole == 'caregiver'
+        language: _selectedRole == 'User' ? _selectedLanguage : null,
+        phoneNumber: _selectedRole == 'Caregiver'
             ? _phoneController.text.trim()
             : null,
       );
