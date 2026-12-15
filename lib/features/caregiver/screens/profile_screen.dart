@@ -298,7 +298,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                 children: [
                   ClipOval(
                     child: Image.asset(
-                      'assets/images/logo.png',
+                      'assets/logos/caregiverLogo.png',
                       width: 35,
                       height: 35,
                       fit: BoxFit.cover,

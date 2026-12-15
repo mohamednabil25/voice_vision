@@ -469,7 +469,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
         ),
         child: ClipOval(
           child: Image.asset(
-            'assets/images/logo.png',
+            'assets/logos/userLogo.png',
             width: 63,
             height: 63,
             fit: BoxFit.cover,

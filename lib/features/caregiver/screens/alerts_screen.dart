@@ -150,7 +150,7 @@ class _AlertsScreenState extends State<AlertsScreen> {
           children: [
             ClipOval(
               child: Image.asset(
-                'assets/images/logo.png',
+                'assets/logos/caregiverLogo.png',
                 width: 36,
                 height: 36,
                 fit: BoxFit.cover,

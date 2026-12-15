@@ -55,7 +55,12 @@ class _CaregiverHomeScreenState extends State<CaregiverHomeScreen> {
                 child: Container(
                   color: const Color(0xFFE2E8EF),
                   alignment: Alignment.center,
-                  child: const AppLogo(size: 46),
+                  child: Image.asset(
+                    'assets/logos/caregiverLogo.png',
+                    width: 46,
+                    height: 46,
+                    fit: BoxFit.cover,
+                  ),
                 ),
               ),
             ),

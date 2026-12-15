@@ -12,7 +12,7 @@ class AppLogo extends StatelessWidget {
         width: size,
         height: size,
         child: Image.asset(
-          'assets/images/logo.png',
+          'assets/logos/userLogo.png',
           width: size,
           height: size,
           fit: BoxFit.cover,

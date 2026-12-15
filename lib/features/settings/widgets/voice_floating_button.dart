@@ -265,7 +265,7 @@ class _VoiceFloatingButtonState extends State<VoiceFloatingButton> {
     ])) {
       provider.setTextSize('Small (20)');
       await _showMessage(
-        isArabic ? 'رجعنا الخط للحجم العادي' : 'Text size reset',
+        isArabic ? 'رجع الخط للحجم العادي' : 'Text size reset',
       );
     } else {
       await _showMessage(

@@ -45,6 +45,5 @@ flutter:
   uses-material-design: true
 
   assets:
-    - assets/logos/logo.png
     - assets/models/best1copy.tflite
-    - assets/images/
+    - assets/logos/

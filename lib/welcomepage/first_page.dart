@@ -46,7 +46,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
                 CircleAvatar(
                   radius: 50,
 
-                  backgroundImage: AssetImage('assets/logos/logo.png'),
+                  backgroundImage: AssetImage('assets/logos/userLogo.png'),
                 ),
                 const SizedBox(height: 28),
                 LocalizedText(

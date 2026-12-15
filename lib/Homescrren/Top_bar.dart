@@ -12,22 +12,20 @@ class Top_bar extends StatelessWidget {
     double width = MediaQuery.of(context).size.width;
     return Row(
       children: [
-        Container(
-          //width: width * 0.12,
-          // height: height * 0.06,
-          padding: const EdgeInsets.all(12),
-          margin: const EdgeInsetsDirectional.only(start: 4, top: 6),
-          decoration: const BoxDecoration(
-            color: Colorss.blue,
-            shape: BoxShape.circle,
-          ),
-          child: IconButton(
-            icon: const Icon(
-              Icons.remove_red_eye_outlined,
-              color: Colorss.primaryColor,
-              size: 30,
+        SizedBox(
+          width: width * 0.12,
+          height: height * 0.06,
+          child: ClipOval(
+            child: Container(
+              color: const Color(0xFFE2E8EF),
+              alignment: Alignment.center,
+              child: Image.asset(
+                'assets/logos/userLogo.png',
+                width: width * 0.12,
+                height: height * 0.06,
+                fit: BoxFit.cover,
+              ),
             ),
-            onPressed: () {},
           ),
         ),
         SizedBox(width: width * 0.04),

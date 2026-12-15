@@ -1,3 +1,5 @@
+import 'dart:ffi';
+
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
 import 'package:voice_vision/main-widgets/localized_text.dart';
@@ -34,11 +36,15 @@ class HomeScreen extends StatelessWidget {
         child: ListView(
           padding: EdgeInsets.zero,
           children: [
-            DrawerHeader(
-              decoration: BoxDecoration(color: Colorss.blue),
-              child: LocalizedText(
-                'Voice Vision',
-                style: TextStyle(color: Colors.white, fontSize: 24),
+            SizedBox(
+              height: height * 0.16,
+              child: DrawerHeader(
+                decoration: BoxDecoration(color: Colorss.blue),
+
+                child: LocalizedText(
+                  'Voice Vision',
+                  style: TextStyle(color: Colors.white, fontSize: 24),
+                ),
               ),
             ),
             ListTile(
